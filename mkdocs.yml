@@ -11,7 +11,7 @@ copyright: |
   <br><a href="https://icp.gov.moe/?keyword=20258074" target="_blank">萌 ICP 备 20258074 号</a>
 repo_url: https://github.com/PumpkinJui/blog/
 theme:
-  name: material
+  variant: modern
   custom_dir: overrides
   features:
     - content.code.annotate
