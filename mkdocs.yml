@@ -160,6 +160,7 @@ plugins:
       date_from_meta:
         as_creation: date.created
         as_update: date.updated
+        default_timezone: Asia/Shanghai
       categories:
         - categories
         - tags
