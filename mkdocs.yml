@@ -37,15 +37,6 @@ theme:
     - search.suggest
     - toc.follow
   icon:
-    tag:
-      ai: material/robot
-      gitbook: simple/gitbook
-      mc: material/minecraft
-      pages: simple/cloudflarepages
-      py: simple/python
-      pushu: material/pine-tree
-      relations: material/account-multiple
-      music: material/music
     repo: simple/github
   language: zh
   palette:
@@ -143,11 +134,11 @@ plugins:
         - 学习
         - 游戏
         - 邮政
+        - AI
       draft_if_future_date: true
       post_excerpt: required
       post_readtime: false
       post_slugify_separator: _
-  - offline
   - privacy:
       enabled: !ENV [CI, false]
       assets_exclude:
@@ -156,7 +147,6 @@ plugins:
       enabled: !ENV [CI, false]
       cards_layout_options:
         font_family: Noto Sans SC
-  - tags
   - git-revision-date-localized:
       # enabled: !ENV [CI, false]
       enable_creation_date: true
@@ -171,7 +161,6 @@ plugins:
         default_timezone: Asia/Shanghai
       categories:
         - categories
-        - tags
 extra:
   social:
     - icon: lucide/rss
@@ -183,14 +172,5 @@ extra:
     - icon: lucide/mail
       link: about/contact.html
       name: Email
-  tags:
-    AI: ai
-    GitBook: gitbook
-    Minecraft: mc
-    Pages: pages
-    Python: py
-    朴树: pushu
-    人际: relations
-    音乐: music
 extra_css:
   - stylesheets/extra.css

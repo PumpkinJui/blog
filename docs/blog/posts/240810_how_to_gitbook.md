@@ -5,9 +5,6 @@ date:
 slug: how_to_gitbook
 categories:
   - 技术
-tags:
-  - GitBook
-  - Pages
 ---
 # 如何配置 GitBook-cli 环境
 

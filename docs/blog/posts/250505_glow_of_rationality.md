@@ -6,7 +6,6 @@ slug: glow_of_rationality
 categories:
   - 附中
   - 学习
-tags:
   - AI
 links:
   - blog/posts/rt/250326.md

@@ -7,8 +7,6 @@ categories:
   - 评 &amp; 感
   - 生活
   - 游戏
-tags:
-  - Minecraft
 ---
 # 评《我的世界大电影》
 
