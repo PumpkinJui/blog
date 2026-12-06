@@ -7,11 +7,16 @@ copyright: |
   Copyright &copy; 2025-2026 PumpkinJui
   <br><a href="https://beian.miit.gov.cn/" target="_blank">蒙 ICP 备 2025029368 号 - 1</a>
   <br><a href="https://beian.mps.gov.cn/#/query/webSearch?code=15010502002400" rel="noreferrer" target="_blank">
-  <picture><source srcset="/img/mps.webp" type="image/webp"><img src="/img/mps.png" alt="公安备案" draggable="false" style="height: 1em; vertical-align: middle; pointer-events: none; -webkit-user-select: none; user-select: none;"></picture>蒙公网安备 15010502002400 号</a>
+  <picture>
+    <source srcset="/img/mps.webp" type="image/webp">
+    <img src="/img/mps.png" alt="公安备案" draggable="false"
+    style="height: 1em; vertical-align: middle; pointer-events: none; -webkit-user-select: none; user-select: none;">
+  </picture>蒙公网安备 15010502002400 号</a>
   <br><a href="https://icp.gov.moe/?keyword=20258074" target="_blank">萌 ICP 备 20258074 号</a>
-repo_url: https://github.com/PumpkinJui/blog/
+repo_url: https://github.com/PumpkinJui/blog
+repo_name: PumpkinJui/blog
 theme:
-  name: material
+  variant: modern
   custom_dir: overrides
   features:
     - content.code.annotate
@@ -25,36 +30,29 @@ theme:
     - navigation.instant.progress
     - navigation.indexes
     - navigation.prune
-    - navigation.top
+    - navigation.sections
+    - navigation.tabs
     - search.highlight
     - search.share
     - search.suggest
     - toc.follow
   icon:
-    tag:
-      ai: material/robot
-      gitbook: simple/gitbook
-      mc: material/minecraft
-      pages: simple/cloudflarepages
-      py: simple/python
-      pushu: material/pine-tree
-      relations: material/account-multiple
-      music: material/music
+    repo: simple/github
   language: zh
   palette:
     - media: "(prefers-color-scheme)"
       toggle:
-        icon: material/brightness-auto
+        icon: lucide/sun-moon
         name: 切换到亮色模式
     - media: "(prefers-color-scheme: light)"
       scheme: default
       toggle:
-        icon: material/brightness-7
+        icon: lucide/sun
         name: 切换到暗色模式
     - media: "(prefers-color-scheme: dark)"
       scheme: slate
       toggle:
-        icon: material/brightness-4
+        icon: lucide/moon
         name: 切换到自动模式
 nav:
   - index.md
@@ -66,6 +64,7 @@ nav:
     - about/slogan.md
     - about/contact.md
 markdown_extensions:
+  - abbr
   - attr_list
   - footnotes
   - md_in_html
@@ -79,6 +78,7 @@ markdown_extensions:
       generic: true
   - pymdownx.betterem
   - pymdownx.blocks.admonition
+  - pymdownx.blocks.caption
   - pymdownx.blocks.details
   - pymdownx.blocks.tab:
       alternate_style: true
@@ -87,8 +87,8 @@ markdown_extensions:
           case: lower
   - pymdownx.caret
   - pymdownx.emoji:
-      emoji_index: !!python/name:material.extensions.emoji.twemoji
-      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+      emoji_index: !!python/name:zensical.extensions.emoji.twemoji
+      emoji_generator: !!python/name:zensical.extensions.emoji.to_svg
   - pymdownx.fancylists
   - pymdownx.highlight:
       anchor_linenums: true
@@ -135,20 +135,20 @@ plugins:
         - 学习
         - 游戏
         - 邮政
+        - AI
       draft_if_future_date: true
       post_excerpt: required
       post_readtime: false
       post_slugify_separator: _
-  - offline
   - privacy:
       enabled: !ENV [CI, false]
       assets_exclude:
         - fontsapi.zeoseven.com/*
+        - cdn.jsdmirror.com/npm/katex@0/dist/katex.min.css
   - social:
       enabled: !ENV [CI, false]
       cards_layout_options:
         font_family: Noto Sans SC
-  - tags
   - git-revision-date-localized:
       # enabled: !ENV [CI, false]
       enable_creation_date: true
@@ -160,28 +160,22 @@ plugins:
       date_from_meta:
         as_creation: date.created
         as_update: date.updated
+        default_timezone: Asia/Shanghai
       categories:
         - categories
-        - tags
 extra:
   social:
-    - icon: material/rss
+    - icon: lucide/rss
       link: https://www.pumpkinjui.com/feed_rss_updated.xml
       name: RSS Feed
-    - icon: material/github
+    - icon: simple/github
       link: https://github.com/PumpkinJui
       name: GitHub
-    - icon: material/email-outline
+    - icon: lucide/mail
       link: about/contact.html
       name: Email
-  tags:
-    AI: ai
-    GitBook: gitbook
-    Minecraft: mc
-    Pages: pages
-    Python: py
-    朴树: pushu
-    人际: relations
-    音乐: music
+extra_javascript:
+  - https://cdn.jsdmirror.com/npm/tablesort@5/dist/tablesort.min.js
+  - javascripts/tablesort.js
 extra_css:
   - stylesheets/extra.css

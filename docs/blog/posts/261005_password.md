@@ -14,8 +14,10 @@ categories:
 
 <!-- more -->
 
-<script src="/javascripts/mathjax.js" async></script>
-<script src="https://cdn.jsdmirror.com/npm/mathjax@4/tex-mml-chtml.js" async></script>
+<link href="https://cdn.jsdmirror.com/npm/katex@0/dist/katex.min.css" onload="this.rel='stylesheet'" rel="preload" as="style" />
+<script src="https://cdn.jsdmirror.com/npm/katex@0/dist/katex.min.js" defer></script>
+<script src="https://cdn.jsdmirror.com/npm/katex@0/dist/contrib/auto-render.min.js" defer></script>
+<script src="/javascripts/katex.js" defer></script>
 
 ## Bitwarden
 

@@ -5,8 +5,6 @@ date:
 slug: pages_fetch_depth
 categories:
   - 技术
-tags:
-  - Pages
 ---
 # 如何使 Cloudflare Pages 显示文档的创建和修改时间
 

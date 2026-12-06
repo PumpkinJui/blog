@@ -1,4 +1,9 @@
 :root {
   --md-text-font: "LXGW Bright";
   --md-code-font: "LXGW Bright Code";
+  text-autospace: normal;
+}
+
+pre {
+  text-autospace: no-autospace;
 }

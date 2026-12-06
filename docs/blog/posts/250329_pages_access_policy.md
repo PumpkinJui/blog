@@ -5,8 +5,6 @@ date:
 slug: pages_access_policy
 categories:
   - 技术
-tags:
-  - Pages
 ---
 # 如何关闭 Cloudflare Pages 的 Access Policy 功能
 
