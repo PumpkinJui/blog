@@ -13,7 +13,8 @@ copyright: |
     style="height: 1em; vertical-align: middle; pointer-events: none; -webkit-user-select: none; user-select: none;">
   </picture>蒙公网安备 15010502002400 号</a>
   <br><a href="https://icp.gov.moe/?keyword=20258074" target="_blank">萌 ICP 备 20258074 号</a>
-repo_url: https://github.com/PumpkinJui/blog/
+repo_url: https://github.com/PumpkinJui/blog
+repo_name: PumpkinJui/blog
 theme:
   variant: modern
   custom_dir: overrides
