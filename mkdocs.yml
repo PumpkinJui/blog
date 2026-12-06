@@ -29,6 +29,8 @@ theme:
     - navigation.instant.progress
     - navigation.indexes
     - navigation.prune
+    - navigation.sections
+    - navigation.tabs
     - navigation.top
     - search.highlight
     - search.share
@@ -44,21 +46,22 @@ theme:
       pushu: material/pine-tree
       relations: material/account-multiple
       music: material/music
+    repo: simple/github
   language: zh
   palette:
     - media: "(prefers-color-scheme)"
       toggle:
-        icon: material/brightness-auto
+        icon: lucide/sun-moon
         name: 切换到亮色模式
     - media: "(prefers-color-scheme: light)"
       scheme: default
       toggle:
-        icon: material/brightness-7
+        icon: lucide/sun
         name: 切换到暗色模式
     - media: "(prefers-color-scheme: dark)"
       scheme: slate
       toggle:
-        icon: material/brightness-4
+        icon: lucide/moon
         name: 切换到自动模式
 nav:
   - index.md
@@ -83,6 +86,7 @@ markdown_extensions:
       generic: true
   - pymdownx.betterem
   - pymdownx.blocks.admonition
+  - pymdownx.blocks.caption
   - pymdownx.blocks.details
   - pymdownx.blocks.tab:
       alternate_style: true
@@ -170,13 +174,13 @@ plugins:
         - tags
 extra:
   social:
-    - icon: material/rss
+    - icon: lucide/rss
       link: https://www.pumpkinjui.com/feed_rss_updated.xml
       name: RSS Feed
-    - icon: material/github
+    - icon: simple/github
       link: https://github.com/PumpkinJui
       name: GitHub
-    - icon: material/email-outline
+    - icon: lucide/mail
       link: about/contact.html
       name: Email
   tags:
