@@ -32,7 +32,6 @@ theme:
     - navigation.prune
     - navigation.sections
     - navigation.tabs
-    - navigation.top
     - search.highlight
     - search.share
     - search.suggest
@@ -65,6 +64,7 @@ nav:
     - about/slogan.md
     - about/contact.md
 markdown_extensions:
+  - abbr
   - attr_list
   - footnotes
   - md_in_html
