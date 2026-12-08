@@ -1,2 +1,8 @@
 * text auto
+*.otf binary
+*.ttf binary
+*.woff binary
+*.woff2 binary
 uv.lock -diff
+docs/external/** -diff
+docs/fonts -diff

@@ -63,6 +63,8 @@ nav:
     - about/history.md
     - about/slogan.md
     - about/contact.md
+exclude_docs: |
+  /external/**/*.md
 markdown_extensions:
   - abbr
   - attr_list

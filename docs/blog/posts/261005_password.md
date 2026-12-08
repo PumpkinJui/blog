@@ -14,9 +14,9 @@ categories:
 
 <!-- more -->
 
-<link href="https://cdn.jsdmirror.com/npm/katex@0/dist/katex.min.css" onload="this.rel='stylesheet'" rel="preload" as="style" />
-<script src="https://cdn.jsdmirror.com/npm/katex@0/dist/katex.min.js" defer></script>
-<script src="https://cdn.jsdmirror.com/npm/katex@0/dist/contrib/auto-render.min.js" defer></script>
+<link href="/external/katex/katex.min.css" onload="this.rel='stylesheet'" rel="preload" as="style" />
+<script src="/external/katex/katex.min.js" defer></script>
+<script src="/external/katex/contrib/auto-render.min.js" defer></script>
 <script src="/javascripts/katex.js" defer></script>
 
 ## Bitwarden
