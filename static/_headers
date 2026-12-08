@@ -1,0 +1,5 @@
+/*
+	Cross-Origin-Opener-Policy: same-origin
+	Cross-Origin-Resource-Policy: same-origin
+	Permissions-Policy: accelerometer=(), ambient-light-sensor=(), autoplay=(), bluetooth=(), browsing-topics=(), camera=(), ch-ua-high-entropy-values=(), compute-pressure=(), display-capture=(), fullscreen=(self), geolocation=(), gyroscope=(), hid=(), idle-detection=(), local-fonts=(), magnetometer=(), microphone=(), midi=(), otp-credentials=(), payment=(), picture-in-picture=(self), private-state-token-issuance=(), private-state-token-redemption=(), publickey-credentials-create=(), publickey-credentials-get=(), screen-wake-lock=(), serial=(), storage-access=(), usb=(), web-share=(self), xr-spatial-tracking=()
+	Referrer-Policy: no-referrer
