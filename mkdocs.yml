@@ -144,9 +144,6 @@ plugins:
       post_slugify_separator: _
   - privacy:
       enabled: !ENV [CI, false]
-      assets_exclude:
-        - fontsapi.zeoseven.com/*
-        - cdn.jsdmirror.com/npm/katex@0/dist/katex.min.css
   - social:
       enabled: !ENV [CI, false]
       cards_layout_options:
