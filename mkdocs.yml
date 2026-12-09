@@ -174,7 +174,7 @@ extra:
       link: about/contact.html
       name: Email
 extra_javascript:
-  - external/tablesort/tablesort.min.js
+  - https://cdn.jsdelivr.net/npm/tablesort@5/dist/tablesort.min.js
   - javascripts/tablesort.js
 extra_css:
   - stylesheets/extra.css
