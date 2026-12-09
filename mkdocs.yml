@@ -9,7 +9,7 @@ copyright: |
   <br><a href="https://beian.mps.gov.cn/#/query/webSearch?code=15010502002400" rel="noreferrer" target="_blank">
   <picture>
     <source srcset="/img/mps.webp" type="image/webp">
-    <img src="/img/mps.png" alt="公安备案" decoding="async"
+    <img src="/img/mps.png" alt="公安备案" decoding="async" loading="lazy"
     draggable="false" style="height: 1em; vertical-align: middle; pointer-events: none; -webkit-user-select: none; user-select: none;">
   </picture>蒙公网安备 15010502002400 号</a>
   <br><a href="https://icp.gov.moe/?keyword=20258074" target="_blank">萌 ICP 备 20258074 号</a>
