@@ -48,3 +48,4 @@
 - 10 月 20 日，为应对注册局涨价，`pumpkinjui.com` 提前续费一年。  
   同日，开启 `clientTransferProhibited`。
 - 12 月 06 日至 07 日，将博客由 Material for MkDocs 迁移至 Zensical。
+- 12 月 08 日至 09 日，实现了 KaTeX 和字体的自托管，并针对 [sitespeed.io](https://www.sitespeed.io/) 的建议进行优化。
