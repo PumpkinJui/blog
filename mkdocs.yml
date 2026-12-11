@@ -36,6 +36,7 @@ theme:
     - search.share
     - search.suggest
     - toc.follow
+  font: false
   icon:
     repo: simple/github
   language: zh
