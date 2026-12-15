@@ -154,6 +154,10 @@ plugins:
       enable_creation_date: true
       fallback_to_build_date: true
       timezone: Asia/Shanghai
+  - minify:
+      minify_html: true
+      minify_inline_js: true
+      minify_inline_css: true
   - rss:
       enabled: !ENV [CI, false]
       match_path: blog/posts/.*
