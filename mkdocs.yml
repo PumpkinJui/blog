@@ -181,6 +181,6 @@ extra:
       name: Email
 extra_javascript:
   - https://cdn.jsdelivr.net/npm/tablesort@5/dist/tablesort.min.js
-  - javascripts/tablesort.js
+  - javascripts/tablesort.min.js
 extra_css:
-  - stylesheets/extra.css
+  - stylesheets/extra.min.css

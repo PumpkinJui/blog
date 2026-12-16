@@ -17,7 +17,7 @@ categories:
 <link href="/external/katex/katex.min.css" onload="this.rel='stylesheet'" rel="preload" as="style" />
 <script src="/external/katex/katex.min.js" defer></script>
 <script src="/external/katex/contrib/auto-render.min.js" defer></script>
-<script src="/javascripts/katex.js" defer></script>
+<script src="/javascripts/katex.min.js" defer></script>
 
 ## Bitwarden
 

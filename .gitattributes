@@ -6,3 +6,5 @@
 uv.lock -diff
 docs/external/** -diff
 docs/fonts -diff
+*.min.css -diff
+*.min.js -diff
