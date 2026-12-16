@@ -23,6 +23,7 @@ theme:
     - content.code.copy
     - content.footnote.tooltips
     - content.tabs.link
+    - content.tooltips
     - header.autohide
     - navigation.footer
     - navigation.instant
