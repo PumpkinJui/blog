@@ -1,7 +1,7 @@
 ---
 site_name: 楠瓜室
-site_description: Thank you for watching my dream.
 site_author: PumpkinJui
+site_description: Thank you for watching my dream.
 site_url: https://www.pumpkinjui.com/
 copyright: |
   Copyright &copy; 2025-2026 PumpkinJui
@@ -13,8 +13,19 @@ copyright: |
     draggable="false" style="height: 1em; width: auto; vertical-align: middle; pointer-events: none; -webkit-user-select: none; user-select: none;">
   </picture>蒙公网安备15010502002400号</a>
   <br><a href="https://icp.goyv.moe/?keyword=20258074" target="_blank">萌ICP备20258074号</a>
-repo_url: https://github.com/PumpkinJui/blog
 repo_name: PumpkinJui/blog
+repo_url: https://github.com/PumpkinJui/blog
+exclude_docs: |
+  external/**/*.md
+nav:
+  - index.md
+  - Blog:
+    - blog/index.md
+  - 关于:
+    - about/index.md
+    - about/history.md
+    - about/slogan.md
+    - about/contact.md
 strict: true
 theme:
   variant: modern
@@ -57,17 +68,6 @@ theme:
       toggle:
         icon: lucide/moon
         name: 切换到自动模式
-nav:
-  - index.md
-  - Blog:
-    - blog/index.md
-  - 关于:
-    - about/index.md
-    - about/history.md
-    - about/slogan.md
-    - about/contact.md
-exclude_docs: |
-  external/**/*.md
 markdown_extensions:
   - abbr
   - attr_list
