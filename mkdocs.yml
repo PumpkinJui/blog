@@ -15,6 +15,7 @@ copyright: |
   <br><a href="https://icp.gov.moe/?keyword=20258074" target="_blank">萌 ICP 备 20258074 号</a>
 repo_url: https://github.com/PumpkinJui/blog
 repo_name: PumpkinJui/blog
+strict: true
 theme:
   variant: modern
   custom_dir: overrides
