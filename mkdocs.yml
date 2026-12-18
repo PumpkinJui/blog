@@ -5,14 +5,17 @@ site_description: Thank you for watching my dream.
 site_url: https://www.pumpkinjui.com/
 copyright: |
   Copyright &copy; 2025-2026 PumpkinJui
-  <br><a href="https://beian.miit.gov.cn/" target="_blank">蒙ICP备2025029368号-1</a>
-  <br><a href="https://beian.mps.gov.cn/#/query/webSearch?code=15010502002400" rel="noreferrer" target="_blank">
+  <br>
+  <a href="https://beian.miit.gov.cn/" target="_blank">蒙ICP备2025029368号-1</a>
+  <br>
   <picture>
     <source srcset="/img/mps.webp" type="image/webp">
     <img src="/img/mps.png" alt="公安备案" decoding="async" loading="lazy" width="36" height="40"
     draggable="false" style="height: 1em; width: auto; vertical-align: middle; pointer-events: none; -webkit-user-select: none; user-select: none;">
-  </picture>蒙公网安备15010502002400号</a>
-  <br><a href="https://icp.goyv.moe/?keyword=20258074" target="_blank">萌ICP备20258074号</a>
+  </picture>
+  <a href="https://beian.mps.gov.cn/#/query/webSearch?code=15010502002400" rel="noreferrer" target="_blank">蒙公网安备15010502002400号</a>
+  <br>
+  <a href="https://icp.goyv.moe/?keyword=20258074" target="_blank">萌ICP备20258074号</a>
 repo_name: PumpkinJui/blog
 repo_url: https://github.com/PumpkinJui/blog
 exclude_docs: |
