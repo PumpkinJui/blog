@@ -47,5 +47,4 @@
   同日，添加了 LaTeX 支持。
 - 10 月 20 日，为应对注册局涨价，`pumpkinjui.com` 提前续费一年。  
   同日，开启 `clientTransferProhibited`。
-- 12 月 06 日至 07 日，将博客由 Material for MkDocs 迁移至 Zensical。
-- 12 月 08 日至 09 日，实现了 KaTeX 和字体的自托管，并针对 [sitespeed.io](https://www.sitespeed.io/) 的建议进行优化。
+- 12 月 06 日至 07 日，将博客由 Material for MkDocs 迁移至 Zensical，并带来大量其他更新。作为存档，旧版框架在 [v1](https://github.com/PumpkinJui/blog/tree/v1) 分支可用，最后一个 commit（<https://github.com/PumpkinJui/blog/commit/f7a9c8aba4454145f6a5adfc519947b36fcbed80>）在 [Cloudflare Pages](https://v1.pumpkinjui.pages.dev/) 可用。更多细节见[相关博客](../blog/posts/261207_zensical.md)。
